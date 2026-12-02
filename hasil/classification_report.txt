@@ -1,0 +1,19 @@
+HASIL EVALUASI MODEL
+====================
+
+Total dataset: 362
+Data training: 289
+Data testing: 73
+
+Accuracy: 95.89%
+
+              precision    recall  f1-score   support
+
+    olahraga       0.90      0.95      0.93        20
+     politik       1.00      1.00      1.00        13
+     ekonomi       0.95      1.00      0.98        20
+   kesehatan       1.00      0.90      0.95        20
+
+    accuracy                           0.96        73
+   macro avg       0.96      0.96      0.96        73
+weighted avg       0.96      0.96      0.96        73
